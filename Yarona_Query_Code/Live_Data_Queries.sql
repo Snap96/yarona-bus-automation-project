@@ -1,0 +1,23 @@
+CREATE TABLE dbo.VehicleLiveData (
+    RecordID BIGINT IDENTITY(1,1) PRIMARY KEY,
+    vehicle_uid INT NOT NULL,
+    imei NVARCHAR(20) NOT NULL,
+    device_type NVARCHAR(50),
+    config NVARCHAR(100),
+    veh_grp NVARCHAR(50),
+    name NVARCHAR(100),
+    reg_num NVARCHAR(20),
+    last_response DATETIME2,
+    gps_datetime DATETIME2,
+    latitude DECIMAL(9,6),
+    longitude DECIMAL(9,6),
+    speed DECIMAL(5,2),
+    heading INT,
+    driver_id INT,
+    supp_volt DECIMAL(5,2),
+    int_batt_volt DECIMAL(5,2),
+    int_temp DECIMAL(5,2),
+    ext_temp DECIMAL(5,2),
+    fuel_value DECIMAL(6,2),
+    fuel_percent DECIMAL(5,2)
+);

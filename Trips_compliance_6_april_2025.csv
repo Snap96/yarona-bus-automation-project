@@ -1,0 +1,163 @@
+﻿Service Day;Route;Direction;Vehicle;Driver;Scheduled Departure Time;Observed Departure Time;Time Difference;Punctuality
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;06:00:00;05:49:35;00:10:25;Early
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS001;;06:30:00;06:21:41;00:08:19;Early
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;07:00:00;07:01:32;00:01:32;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS001;;07:30:00;07:30:48;00:00:48;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;08:00:00;08:02:07;00:02:07;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS001;;08:30:00;08:31:26;00:01:26;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;09:00:00;09:01:49;00:01:49;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS001;;09:30:00;09:33:57;00:03:57;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;10:00:00;10:00:46;00:00:46;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS001;;10:30:00;10:27:15;00:02:45;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;11:00:00;11:00:29;00:00:29;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS001;;11:30:00;11:23:46;00:06:14;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;12:00:00;12:02:02;00:02:02;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS001;;13:00:00;13:02:57;00:02:57;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;14:00:00;14:00:15;00:00:15;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;15:00:00;15:00:48;00:00:48;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;16:00:00;16:00:59;00:00:59;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;17:00:00;16:59:55;00:00:05;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;18:00:00;18:00:29;00:00:29;On time
+Sunday, April 6, 2025;F4b;Central to  Bester  - Tlhabane East;BUS010;;19:00:00;19:00:58;00:00:58;On time
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS007;;06:00:00;05:55:57;00:04:03;On time
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS016;;06:30:00;06:21:27;00:08:33;Early
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS007;;07:00:00;07:10:10;00:10:10;Late
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;;;07:30:00;;;Non arrival
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS007;;08:00:00;08:05:54;00:05:54;Late
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;;;08:30:00;;;Non arrival
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;;;09:00:00;;;Non arrival
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS016;;09:30:00;09:31:10;00:01:10;On time
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;;;10:00:00;;;Non arrival
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS007;;10:30:00;10:29:42;00:00:18;On time
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;;;11:00:00;;;Non arrival
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;;;11:30:00;;;Non arrival
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS007;;12:00:00;12:03:43;00:03:43;On time
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS007;;13:00:00;13:07:56;00:07:56;Late
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;;;14:00:00;;;Non arrival
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS007;;15:00:00;15:06:27;00:06:27;Late
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS007;;16:00:00;16:01:50;00:01:50;On time
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS007;;17:00:00;17:00:35;00:00:35;On time
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS007;;18:00:00;18:01:58;00:01:58;On time
+Sunday, April 6, 2025;F5b;Central  to GG  via Foro Spar - Tlhabane East;BUS007;;19:00:00;19:02:23;00:02:23;On time
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;06:10:00;06:14:32;;On time
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;06:40:00;;;Non arrival
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;07:10:00;;;Non arrival
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;07:40:00;07:38:18;00:01:42;On time
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;08:10:00;;;Non arrival
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;08:40:00;08:43:45;23:56:15;On time
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;09:10:00;;;Non arrival
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;09:40:00;09:43:57;23:56:03;On time
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;10:10:00;;;Non arrival
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;10:40:00;10:47:00;23:53:00;Late
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;11:10:00;;;Non arrival
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;11:40:00;11:34:12;00:05:48;Early
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;12:10:00;;;Non arrival
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;13:10:00;;;Non arrival
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;14:10:00;;;Non arrival
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;15:10:00;;;Non arrival
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;16:10:00;;;Non arrival
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;17:10:00;;;Non arrival
+Sunday, April 6, 2025;F6b;Towards Foord St1 - 1;;;18:10:00;;;Non arrival
+Sunday, April 6, 2025;F6a;;;;06:25:00;06:14:32;00:10:28;Early
+Sunday, April 6, 2025;F6a;;;;06:55:00;;;Non arrival
+Sunday, April 6, 2025;F6a;;;;07:25:00;07:26:19;00:01:19;On time
+Sunday, April 6, 2025;F6a;;;;07:55:00;08:01:22;00:06:22;Late
+Sunday, April 6, 2025;F6a;;;;08:25:00;08:26:57;00:01:57;On time
+Sunday, April 6, 2025;F6a;;;;08:55:00;08:58:15;00:03:15;On time
+Sunday, April 6, 2025;F6a;;;;09:25:00;09:27:37;00:02:37;On time
+Sunday, April 6, 2025;F6a;;;;09:55:00;09:57:05;00:02:05;On time
+Sunday, April 6, 2025;F6a;;;;10:25:00;10:24:52;00:00:08;On time
+Sunday, April 6, 2025;F6a;;;;10:55:00;10:57:46;00:02:46;On time
+Sunday, April 6, 2025;F6a;;;;11:25:00;11:24:42;00:00:18;On time
+Sunday, April 6, 2025;F6a;;;;11:55:00;;11:55:00;Non arrival
+Sunday, April 6, 2025;F6a;;;;12:25:00;12:27:07;00:02:07;On time
+Sunday, April 6, 2025;F6a;;;;13:25:00;13:26:55;00:01:55;On time
+Sunday, April 6, 2025;F6a;;;;14:25:00;14:23:10;00:01:50;On time
+Sunday, April 6, 2025;F6a;;;;15:25:00;15:25:45;00:00:45;On time
+Sunday, April 6, 2025;F6a;;;;16:25:00;16:25:47;00:00:47;On time
+Sunday, April 6, 2025;F6a;;;;17:25:00;17:26:32;00:01:32;On time
+Sunday, April 6, 2025;F6a;;;;18:25:00;18:24:54;00:00:06;On time
+Sunday, April 6, 2025;F13;;;;06:00:00;;06:00:00;Non arrival
+Sunday, April 6, 2025;F13;;MBT016;;06:30:00;06:30:37;00:00:37;On time
+Sunday, April 6, 2025;F13;;MBT036;;07:00:00;07:01:39;00:01:39;On time
+Sunday, April 6, 2025;F13;;MBT016;;07:30:00;07:41:37;00:11:37;Late
+Sunday, April 6, 2025;F13;;MBT016;;08:00:00;08:02:11;00:02:11;On time
+Sunday, April 6, 2025;F13;;MBT036;;08:30:00;08:37:45;00:07:45;Late
+Sunday, April 6, 2025;F13;;MBT016;;09:00:00;09:00:29;00:00:29;On time
+Sunday, April 6, 2025;F13;;MBT036;;09:30:00;09:40:34;00:10:34;Late
+Sunday, April 6, 2025;F13;;MBT016;;10:00:00;10:03:40;00:03:40;On time
+Sunday, April 6, 2025;F13;;MBT016;;10:30:00;10:32:35;00:02:35;On time
+Sunday, April 6, 2025;F13;;MBT016;;11:00:00;11:02:29;00:02:29;On time
+Sunday, April 6, 2025;F13;;;;11:30:00;;11:30:00;Non arrival
+Sunday, April 6, 2025;F13;;MBT016;;12:00:00;11:58:00;00:02:00;On time
+Sunday, April 6, 2025;F13;;MBT016;;13:00:00;13:00:38;00:00:38;On time
+Sunday, April 6, 2025;F13;;MBT016;;14:00:00;13:59:52;00:00:08;On time
+Sunday, April 6, 2025;F13;;MBT016;;15:00:00;15:01:38;00:01:38;On time
+Sunday, April 6, 2025;F13;;MBT016;;16:00:00;16:06:20;00:06:20;Late
+Sunday, April 6, 2025;F13;;MBT016;;17:00:00;17:02:13;00:02:13;On time
+Sunday, April 6, 2025;F13;;MBT016;;18:00:00;18:02:33;00:02:33;On time
+Sunday, April 6, 2025;F13;;MBT016;;19:00:00;19:01:10;00:01:10;On time
+Sunday, April 6, 2025;F14a;;;;05:10:00;;;Non arrival
+Sunday, April 6, 2025;F14a;;;;05:25:00;;;Non arrival
+Sunday, April 6, 2025;F14a;;;;05:40:00;;;Non arrival
+Sunday, April 6, 2025;F14a;;;;05:55:00;;;Non arrival
+Sunday, April 6, 2025;F14a;;MBT033;;06:10:00;06:08:35;00:01:25;On time
+Sunday, April 6, 2025;F14a;;;;06:25:00;;06:25:00;Non arrival
+Sunday, April 6, 2025;F14a;;;;06:40:00;06:41:42;23:58:18;On time
+Sunday, April 6, 2025;F14a;;;;06:55:00;;;Non arrival
+Sunday, April 6, 2025;F14a;;MBT033;;07:10:00;07:07:56;00:02:04;On time
+Sunday, April 6, 2025;F14a;;;;07:25:00;;;Non arrival
+Sunday, April 6, 2025;F14a;;MBT033;;07:40:00;07:37:11;00:02:49;On time
+Sunday, April 6, 2025;F14a;;;;07:55:00;;;Non arrival
+Sunday, April 6, 2025;F14a;;MBT033;;08:10:00;08:06:41;00:03:19;On time
+Sunday, April 6, 2025;F14a;;MBT033;;08:40:00;08:35:33;00:04:27;On time
+Sunday, April 6, 2025;F14a;;MBT033;;09:10:00;09:10:22;23:59:38;On time
+Sunday, April 6, 2025;F14a;;MBT033;;09:40:00;09:38:36;00:01:24;On time
+Sunday, April 6, 2025;F14a;;MBT033;;10:10:00;10:06:25;00:03:35;On time
+Sunday, April 6, 2025;F14a;;MBT033;;10:40:00;10:37:35;00:02:25;On time
+Sunday, April 6, 2025;F14a;;MBT033;;11:10:00;11:12:32;;On time
+Sunday, April 6, 2025;F14a;;;;11:40:00;;;Non arrival
+Sunday, April 6, 2025;F14a;;MBT033;;12:10:00;12:08:02;00:01:58;On time
+Sunday, April 6, 2025;F14a;;;;12:40:00;;;Non arrival
+Sunday, April 6, 2025;F14a;;MBT033;;13:10:00;13:12:56;23:57:04;On time
+Sunday, April 6, 2025;F14a;;;;13:40:00;;;Non arrival
+Sunday, April 6, 2025;F14a;;MBT033;;13:55:00;14:05:50;23:49:10;Late
+Sunday, April 6, 2025;F15a;;;;06:10:00;06:12:13;00:02:13;On time
+Sunday, April 6, 2025;F15a;;;;06:40:00;06:41:42;00:01:42;On time
+Sunday, April 6, 2025;F15a;;;;07:10:00;07:10:42;00:00:42;On time
+Sunday, April 6, 2025;F15a;;;;07:40:00;07:42:01;00:02:01;On time
+Sunday, April 6, 2025;F15a;;;;08:10:00;08:10:45;00:00:45;On time
+Sunday, April 6, 2025;F15a;;;;08:40:00;08:35:42;00:04:18;On time
+Sunday, April 6, 2025;F15a;;;;09:10:00;09:10:22;00:00:22;On time
+Sunday, April 6, 2025;F15a;;;;09:40:00;09:53:00;00:13:00;Late
+Sunday, April 6, 2025;F15a;;;;10:10:00;10:10:30;00:00:30;On time
+Sunday, April 6, 2025;F15a;;;;10:40:00;10:40:59;00:00:59;On time
+Sunday, April 6, 2025;F15a;;;;11:10:00;11:12:32;00:02:32;On time
+Sunday, April 6, 2025;F15a;;;;11:40:00;;;Non arrival
+Sunday, April 6, 2025;F15a;;;;12:10:00;12:08:02;00:01:58;On time
+Sunday, April 6, 2025;F15a;;;;13:10:00;13:09:58;00:00:02;On time
+Sunday, April 6, 2025;F15a;;;;14:10:00;14:09:02;00:00:58;On time
+Sunday, April 6, 2025;F15a;;;;15:10:00;;;Non arrival
+Sunday, April 6, 2025;F15a;;;;16:10:00;;;Non arrival
+Sunday, April 6, 2025;F15a;;;;17:10:00;17:09:38;00:00:22;On time
+Sunday, April 6, 2025;F15a;;;;18:10:00;;18:10:00;non arrival
+Sunday, April 6, 2025;F16a;;MBT012;;06:15:00;06:10:23;00:04:37;On time
+Sunday, April 6, 2025;F16a;;MBT022;;06:45:00;;06:45:00;Non arrival
+Sunday, April 6, 2025;F16a;;MBT012;;07:15:00;07:10:18;00:04:42;On time
+Sunday, April 6, 2025;F16a;;MBT022;;07:45:00;07:51:35;00:06:35;Late
+Sunday, April 6, 2025;F16a;;MBT012;;08:15:00;08:10:45;00:04:15;On time
+Sunday, April 6, 2025;F16a;;MBT022;;08:45:00;08:52:50;00:07:50;Late
+Sunday, April 6, 2025;F16a;;MBT012;;09:15:00;09:15:06;00:00:06;On time
+Sunday, April 6, 2025;F16a;;MBT022;;09:45:00;09:48:40;00:03:40;On time
+Sunday, April 6, 2025;F16a;;MBT012;;10:15:00;10:15:34;00:00:34;On time
+Sunday, April 6, 2025;F16a;;MBT022;;10:45:00;10:42:04;00:02:56;On time
+Sunday, April 6, 2025;F16a;;MBT012;;11:15:00;11:12:58;00:02:02;On time
+Sunday, April 6, 2025;F16a;;MBT022;;11:45:00;;11:45:00;Non arrival
+Sunday, April 6, 2025;F16a;;MBT012;;12:15:00;12:14:44;00:00:16;On time
+Sunday, April 6, 2025;F16a;;MBT022;;13:15:00;13:17:16;00:02:16;On time
+Sunday, April 6, 2025;F16a;;MBT012;;14:15:00;14:12:01;00:02:59;On time
+Sunday, April 6, 2025;F16a;;MBT022;;15:15:00;15:16:06;00:01:06;On time
+Sunday, April 6, 2025;F16a;;MBT012;;16:15:00;16:12:47;00:02:13;On time
+Sunday, April 6, 2025;F16a;;MBT022;;17:15:00;17:12:18;00:02:42;On time
+Sunday, April 6, 2025;F16a;;MBT012;;18:15:00;18:11:51;00:03:09;On time
+Sunday, April 6, 2025;F16a;;MBT022;;19:15:00;;19:15:00;Non arrival

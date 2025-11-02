@@ -1,0 +1,1 @@
+SELECT * FROM bus_data.vehicle_records;
