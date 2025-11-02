@@ -1,0 +1,30 @@
+SELECT TOP (1000) [vehicle_uid]
+      ,[imei]
+      ,[device_type]
+      ,[config]
+      ,[veh_grp]
+      ,[name]
+      ,[reg_num]
+      ,[last_response]
+      ,[gps_datetime]
+      ,[latitude]
+      ,[longitude]
+      ,[speed]
+      ,[heading]
+      ,[driver_id]
+      ,[supp_volt]
+      ,[int_batt_volt]
+      ,[int_temp]
+      ,[ext_temp]
+      ,[fuel_value]
+      ,[fuel_percent]
+      ,[ingestion_id]
+      ,[source]
+      ,[created_at]
+      ,[batch_id]
+  FROM [Yarona_Vehicle_Data].[dbo].[VehicleLiveData]
+
+SELECT *
+FROM [Yarona_Vehicle_Data].[dbo].[VehicleLiveData] -- the day entries
+WHERE CAST(gps_datetime AS DATE) = '2025-11-02'
+ORDER BY name, gps_datetime ASC;
